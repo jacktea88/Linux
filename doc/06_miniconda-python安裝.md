@@ -141,6 +141,7 @@ sudo apt install nodejs
 sudo apt install npm
 
 ## 安裝lite-server
+
 npm install lite-server
 
 Node.js 22 安裝（給 Node-RED）
@@ -171,6 +172,10 @@ npm -v
 
 安裝 Node-RED
 npm install -g --unsafe-perm node-red
+
+指定版本
+
+npm install -g --unsafe-perm node-red@4.1.3
 
 啟動 Node-RED
 node-red
