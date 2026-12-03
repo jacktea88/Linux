@@ -67,7 +67,9 @@ The key's randomart image is:
 
 **如果有多個帳號要使用金鑰登入，每個帳號家目錄都要建立.ssh的資料夾並copy金鑰檔案authorized_keys**
 
-可以使用下列指令一氣呵成: 登入 linux 主機, 並將自己的公鑰上傳到主機上的正確位置上. (請將 `svr_xxx.pub`, `host_name` 以及 `user_name` 改成自己的公鑰檔名, linux 主機名稱 (或者是 ip) 及登入的帳號):
+簡易法：vscode copy pub key內容，再貼到linux裏面的authorized_keys檔案，裏面原本是空的沒任何內容
+
+指令法：可以使用下列指令一氣呵成: 登入 linux 主機, 並將自己的公鑰上傳到主機上的正確位置上. (請將 `svr_xxx.pub`, `host_name` 以及 `user_name` 改成自己的公鑰檔名, linux 主機名稱 (或者是 ip) 及登入的帳號):
 
 ```
 cat svr_xxx.pub | ssh user_name@host_name "mkdir ~/.ssh && cat >> ~/.ssh/authorized_keys"
